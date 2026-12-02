@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f9eaf1">
+<title>A Little Birthday Surprise for Mahii ♡</title>
+<style>
+:root{--pink:#f7e6ed;--pink2:#fff5f8;--rose:#9c5876;--rose2:#b87591;--lav:#e9e3f6;--ink:#765d6b;--line:#edcbd9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f8e8ef;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+button{font:inherit}
+.wrap{width:min(920px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:#fff7fbe8;backdrop-filter:blur(12px);border-bottom:1px solid #f0d8e2}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.brand{font-weight:700;color:var(--rose);letter-spacing:.3px}
+.navlinks{display:flex;gap:15px;flex-wrap:wrap}
+.navlinks a{font-size:11px;letter-spacing:.7px;color:#896b7a;text-decoration:none}
+.hero{min-height:84vh;display:grid;place-items:center;text-align:center;padding:38px 0 55px;position:relative;overflow:hidden;background:linear-gradient(180deg,#f6dce8 0%,#fcebf1 48%,#f8e7ef 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:
+radial-gradient(ellipse at 12% 45%,#fff8 0 12%,transparent 30%),
+radial-gradient(ellipse at 82% 30%,#fff9 0 13%,transparent 31%),
+radial-gradient(ellipse at 45% 8%,#e9e3f8aa 0 10%,transparent 28%),
+radial-gradient(ellipse at 15% 100%,#e9a9c5aa 0 14%,transparent 36%),
+radial-gradient(ellipse at 90% 100%,#f4b8ceaa 0 15%,transparent 38%)}
+.hero:after{content:"🦋     ✧       🦋       ♡       ✧";position:absolute;top:17%;left:0;width:100%;font-size:clamp(22px,5vw,38px);letter-spacing:22px;opacity:.7;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.hero-content{position:relative;z-index:1;background:#fff7fb9c;border:1px solid #fff9;border-radius:30px;padding:38px 24px;max-width:760px;box-shadow:0 16px 45px #a75f7a18}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#ad7590}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.02;color:var(--rose);margin:18px 0}
+h2{font-size:clamp(28px,5vw,42px);color:var(--rose);text-align:center;margin:0 0 12px}
+h3{color:var(--rose);margin:8px 0;font-size:21px}
+p{line-height:1.8}
+.lead{font-size:clamp(17px,3vw,21px);max-width:600px;margin:0 auto 25px}
+.date{display:inline-block;border:1px solid #e7c4d4;border-radius:99px;padding:9px 18px;background:#fff9fc;font-size:12px;letter-spacing:1.5px;color:#9e5c79}
+.btn{border:0;border-radius:99px;background:#a85e7e;color:white;padding:14px 24px;cursor:pointer;box-shadow:0 8px 20px #b66d8b35;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#914365}
+section{padding:65px 0}
+.sub{text-align:center;max-width:640px;margin:0 auto 30px;color:#876d7c}
+.panel{background:#fff9fc;border:1px solid #f0dce6;border-radius:26px;padding:clamp(22px,5vw,38px);box-shadow:0 14px 40px #8d587015}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.card{background:linear-gradient(145deg,#fffafd,#fff3f7);border:1px solid #f2dfe8;border-radius:22px;padding:20px;text-align:center;box-shadow:0 5px 15px #a85e7e0b}
+.emoji{font-size:29px}
+.card p{font-size:14px;line-height:1.7;color:#806b79;margin:8px 0 0}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.photo{background:#fff;padding:9px 9px 17px;border-radius:10px;box-shadow:0 7px 20px #6d52651c;transform:rotate(var(--r))}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:linear-gradient(145deg,#f9dfe9,#e9e3fa);border-radius:5px}
+.photo span{display:block;text-align:center;padding-top:10px;color:#94647d;font-size:13px}
+.note{font-size:11px;text-align:center;color:#947f8d;margin-top:17px}
+.letter{font-size:16px;line-height:1.95}
+.letter p{margin:0 0 17px}
+.promise{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#fff5f9;padding:16px;border:1px solid #f4e1e9;border-radius:17px;margin:10px 0;font-size:14px;line-height:1.7}
+.end{text-align:center;padding:75px 0 95px;background:linear-gradient(180deg,#f8e7ef,#eee9f8)}
+.end h2{font-size:clamp(35px,7vw,58px)}
+footer{text-align:center;padding:22px;font-size:11px;color:#a08798;background:#f8e8ef}
+.spark{position:fixed;top:-20px;z-index:20;pointer-events:none;animation:fall 4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:620px){.navlinks{gap:9px}.navlinks a{font-size:9px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:82vh}.hero-content{padding:32px 18px}.card{padding:16px 11px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><div class="brand">for mahii ♡</div><div class="navlinks"><a href="#birthday">BIRTHDAY</a><a href="#little-things">LITTLE THINGS</a><a href="#letter">A LETTER</a><a href="#duas">DUAS</a></div></div></nav>
+<header class="hero">
+ <div class="wrap hero-content">
+  <div class="eyebrow">a little surprise, made with care</div>
+  <h1>Hey, Mahii! ♡ <span style="font-size:.6em">♡</span></h1>
+  <p class="lead">Mere Chanda, mere Shehzadyee, mera bacha — yeh choti si surprise sirf aapke liye. Bas yaad dilana tha ke aap kitni special hain.</p>
+  <div class="date">4TH DECEMBER · YOUR DAY</div><br><br>
+  <button class="btn" onclick="document.querySelector('#birthday').scrollIntoView({behavior:'smooth'})">Open your surprise ✨</button>
+ </div>
+</header>
+<main>
+<section id="birthday"><div class="wrap panel" style="text-align:center">
+ <div class="eyebrow">today is all about you</div><h2>Happy Birthday, Mahii! 🎂</h2>
+ <p class="lead">I hope today brings you the kind of happiness that stays with you long after the candles are blown out.</p>
+ <p>May your year be gentle with you, full of beautiful surprises, warm people, new opportunities and countless reasons to smile.</p>
+ <button class="btn" onclick="celebrate()">A tiny celebration ♡</button>
+</div></section>
+<section id="little-things"><div class="wrap">
+ <h2>Aapki woh baatein jo aapko itna special banati hain ♡</h2><p class="sub">Kabhi kabhi jo khoobiyan hum naturally apne andar rakhte hain, unki tareef sunna bhi zaroori hota hai. Aur aapki tareef toh banti hai, Mahii.</p>
+ <div class="grid">
+  <div class="card"><div class="emoji">🌷</div><h3>Aapki kindness</h3><p>Aapka caring aur thoughtful nature bohat pyara hai. Shayad aap khud bhi is baat ko notice na karti hon, but it matters.</p></div>
+  <div class="card"><div class="emoji">🫶</div><h3>Aapka support</h3><p>Jis tarah aap support karti hain, woh genuinely bohat matter karta hai. Thank you for being you.</p></div>
+  <div class="card"><div class="emoji">✨</div><h3>Aapki cute si baatein</h3><p>Aapki little reactions, expressions aur apne cute se andaaz — yeh sab aapko aap banate hain.</p></div>
+  <div class="card"><div class="emoji">🦋</div><h3>Aapki strength</h3><p>Har waqt strong rehna zaroori nahi. Aapki feelings bhi important hain, aur aap jaisi hain bohat achi hain.</p></div>
+  <div class="card"><div class="emoji">☁️</div><h3>Aapka soft heart</h3><p>Aapki feelings matter karti hain. Aap bhi utni hi care, patience aur understanding deserve karti hain.</p></div>
+  <div class="card"><div class="emoji">💗</div><h3>Bas aapka aap hona</h3><p>Aapko kisi aur jaisa banne ki zaroorat nahi. You deserve good things just as you are.</p></div>
+ </div>
+</div></section>
+<section id="gallery"><div class="wrap">
+ <h2>A little gallery of Mahii ♡</h2><p class="sub">Your favourite photos belong here. Add your pictures to the <b>images</b> folder using the filenames shown below.</p>
+ <div class="gallery">
+  <div class="photo" style="--r:-2deg"><img src="images/photo1.jpg" alt="Add Mahii's photo 1" onerror="this.src='https://placehold.co/500x625/f8dfe9/a85478?text=Add+photo1.jpg'"><span>mere Chanda ♡</span></div>
+  <div class="photo" style="--r:2deg"><img src="images/photo2.jpg" alt="Add Mahii's photo 2" onerror="this.src='https://placehold.co/500x625/e9e3fa/a85478?text=Add+photo2.jpg'"><span>little moments</span></div>
+  <div class="photo" style="--r:-1deg"><img src="images/photo3.jpg" alt="Add Mahii's photo 3" onerror="this.src='https://placehold.co/500x625/f9e9ef/a85478?text=Add+photo3.jpg'"><span>keep shining</span></div>
+  <div class="photo" style="--r:2deg"><img src="images/photo4.jpg" alt="Add Mahii's photo 4" onerror="this.src='https://placehold.co/500x625/e9e3fa/a85478?text=Add+photo4.jpg'"><span>one of a kind</span></div>
+  <div class="photo" style="--r:-2deg"><img src="images/photo5.jpg" alt="Add Mahii's photo 5" onerror="this.src='https://placehold.co/500x625/f8dfe9/a85478?text=Add+photo5.jpg'"><span>beautiful soul</span></div>
+  <div class="photo" style="--r:1deg"><img src="images/photo6.jpg" alt="Add Mahii's photo 6" onerror="this.src='https://placehold.co/500x625/f9e9ef/a85478?text=Add+photo6.jpg'"><span>always appreciated</span></div>
+ </div><p class="note">Tip: JPG photos work best. You can replace these six images or add more later.</p>
+</div></section>
+<section id="letter"><div class="wrap">
+ <h2>Dil se aapke liye ek choti si baat ♡</h2><p class="sub">Kuch baatein dil se kehna zaroori hota hai.</p>
+ <div class="panel letter">
+  <p>Mahii, mera bacha, mere Chanda, mere Shehzadyee…</p>
+  <p>I hope aapko andaza ho ke aap kitni special hain. Aapki kindness, aapka supportive nature, aapki cuteness, aapki choti choti thoughtful baatein — sab genuinely bohat pyari hain. Aap logon ko jis tarah feel karwati hain ke unki baat suni ja rahi hai, that's something special. Please apni in khoobiyon ko kabhi kam mat samajhna.</p>
+  <p>Aur ek baat… past mein meri wajah se aap hurt hui, meri kisi baat ya action ne aapka dil dukhaya, toh I am genuinely sorry. Mujhe pata hai sirf sorry kehne se woh moments undo nahi ho sakte, aur na hi main expect karta hoon ke chand words se sab theek ho jaye. Aap deserve karti thin ke main aapko zyada samajhta, patiently sunta aur aapki feelings ka khayal rakhta.</p>
+  <p>Main khud par kaam kar raha hoon aur chahta hoon ke mera change sirf words mein nahi, mere actions mein bhi nazar aaye — patience, respect, understanding aur consistency mein. Main kabhi aapke past ko aapko hurt karne ke liye use nahi karna chahta, na koi tana dena chahta hoon, na aapki kisi vulnerable baat ko aapke against use karna. Aap deserve karti hain ke apni baat bina dare keh sakein.</p>
+  <p>Jab bhi aapka dil kisi baat se pareshan ho, ya overthinking ho rahi ho, you can talk. Main koshish karunga ke aapki har baat bina judge kiye sunun — chahe woh choti si baat ho ya bohat lambi overthinking. Aapko har waqt okay pretend karne ki zaroorat nahi. Aur agar kabhi space chahiye ho, I'll respect that too.</p>
+  <p>Bas itna yaad rakhna: aapki feelings important hain, aapki baat important hai. Aur jis din aap khud ko strong feel na karo, us din bhi aap care aur kindness deserve karti hain.</p>
+  <p>Thank you, mere Chanda, for being you. Dua hai aapki life ka yeh naya year bohat peaceful, bright aur khoobsurat moments se bhara ho.</p>
+  <p style="color:#a85478;font-style:italic">Bohat sari duas aur dil se appreciation ke saath,<br>aapki khushi chahne wala ♡</p>
+ </div>
+</div></section>
+<section id="duas"><div class="wrap">
+ <h2>Mere Shehzadyee ke liye dil se duas 🤍</h2><p class="sub">Allah kare aapke dil ki har achi khwahish poori ho.</p>
+ <div class="panel">
+  <div class="promise"><span>🤲</span><div>Allah aapko woh sab ata farmaye jo aapka dil chahta hai — aur us se bhi behtar jo aap soch bhi na sakein.</div></div>
+  <div class="promise"><span>🌙</span><div>Allah aapki mushkilein asaan kare, aapki pareshaniyan door kare aur aapke dil ko sukoon de.</div></div>
+  <div class="promise"><span>🌸</span><div>Aapke aas paas hamesha aise log hon jo aapki izzat karein, aapko samjhein aur aapki khushi mein khush hon.</div></div>
+  <div class="promise"><span>☀️</span><div>Kabhi khud ko akela mehsoos na karna pade. Allah aapko har zaroorat ke waqt acha saath aur support ata kare.</div></div>
+  <div class="promise"><span>🦋</span><div>Aapke liye har naya darwaza taraqqi, confidence, opportunities aur muskurane ki wajah ban kar khule.</div></div>
+  <div class="promise"><span>💗</span><div>Zindagi ke mushkil dinon mein bhi aap apni worth kabhi na bhooliye. Aap bohat qeemti hain.</div></div>
+ </div>
+</div></section>
+<section class="end"><div class="wrap">
+ <div class="eyebrow">one last thing, shehzadyee</div><h2>Aisi hi rahiye, mere Chanda. ♡</h2>
+ <p class="lead">Dua hai aapko hamesha aisi khushi mile jisme sukoon ho, aisi izzat mile jo aap deserve karti hain, aur aise log milen jin ke saamne aap bilkul apni tarah reh sakein.</p>
+ <p style="color:#a85478;font-size:21px">Happy Birthday, Mahii — mera bacha, mere Chanda, mere Shehzadyee! 🌷</p>
+ <p style="font-size:13px">Mera Bacha ♡ Chanda ♡ Shehzadyee</p>
+ <button class="btn" onclick="celebrate()">Make a wish ✨</button>
+</div></section>
+</main>
+<footer>Made with care for Mahii · 4 December ♡</footer>
+<script>
+function celebrate(){
+ const symbols=['♡','✦','✿','✨','💗'];
+ for(let i=0;i<34;i++){
+  const el=document.createElement('span');el.className='spark';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';el.style.fontSize=(14+Math.random()*18)+'px';
+  el.style.animationDuration=(2.5+Math.random()*2.5)+'s';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),5200);
+ }
+}
+</script>
+</body></html>
